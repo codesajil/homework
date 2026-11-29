@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+        }
+        #home {
+            flex: 1;
+        }
+        #aboutme {
+            flex: 1;
+        }
+        #audio{
+            display:flex;
+            justify-content:left;
+            padding: 10px;
+            background-color: rgb(202, 173, 230);
+        }
+        #image{
+            display:flex;
+            justify-content:center;
+            padding: 40px;
+            background-color: rgb(173, 230, 192);
+        }
+        #video{
+            display:flex;
+            justify-content:right;
+            padding: 10px;
+            background-color: rgb(185, 173, 230);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div>
+        <marquee direction="right">
+            <p>WELCOME TO MY WEBSITE
+            </p>
+        </marquee>
+    </div>
+
+    <div class="container">
+        <div id="home">
+            <p>home </p>
+        </div>
+        <div id="aboutme">
+            <p> about me </p>
+        </div>
+    </div>
+    <div class="container">
+         <div>
+               <audio controls autoplay id="audio">
+                   <source src="hee.mp3" type="audio/mpeg">
+               </audio>
+
+         </div>
+
+        <div id="image">
+              
+           <image src="home.jpg" alt="Image" width="300" height="300">
+        </div>
+
+       <div id="video">
+
+           <video width="500" height="500" controls autoplay>
+                <source src="13006322_2160_3840_30fps.mp4" type="video/mp4">
+            </video>
+
+       </div>
+    </div>
+    <div>
+    <footer>
+        <p>contacts</p>
+    </footer>
+    </div>
+</body>
+
+</html>
